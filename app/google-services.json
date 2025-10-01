@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "720244659695",
+    "project_id": "studio-906673572-12c04",
+    "storage_bucket": "studio-906673572-12c04.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:720244659695:android:f5a605cec31274591e521a",
+        "android_client_info": {
+          "package_name": "com.example.feederwatch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5DwVZmEUgxaTRyGZC4_oFNayQ16_aRsU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:720244659695:android:60f8ec42c041d9db1e521a",
+        "android_client_info": {
+          "package_name": "com.feederwatch.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5DwVZmEUgxaTRyGZC4_oFNayQ16_aRsU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:720244659695:android:2e370fe48769cea61e521a",
+        "android_client_info": {
+          "package_name": "com.feederwatch.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5DwVZmEUgxaTRyGZC4_oFNayQ16_aRsU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
